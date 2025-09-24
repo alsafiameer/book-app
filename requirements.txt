@@ -1,0 +1,7 @@
+Flask
+SQLAlchemy
+Flask-Login
+Flask-Migrate
+Flask-Cors
+pytest
+requests
